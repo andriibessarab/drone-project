@@ -1,0 +1,32 @@
+Item #,*Designator,*Qty,Manufacturer,*Mfg Part #,Description / Value,*Package/Footprint,Type,Your Instructions / Notes
+1,"C1,C2,C3",3,Murata,GCM21BR71C475KA73L,Cap 4.7uF 16V X7R 10%,0805,SMD,
+2,"C4,C5,C6,C8,C10,C11,C12,C14,C16,C17,C18,C19,C20,C23,C24",15,Murata,GCJ188R71C104KA01D,Cap 100nF 16V X7R 10%,0603,SMD,
+3,"C7,C9",2,Murata,GRM21BR71C225KA12L,Cap 2.2uF 16V X7R 10%,0805,SMD,
+4,C13,1,Murata,GCM21BR71C105KA58L,Cap 1uF 16V X7R 10%,0805,SMD,
+5,"C21,C22",2,Murata,GRM1555C1H100JA01J,Cap 10pF 50V C0G 5%,0402,SMD,
+6,"D1,D4",2,ON Semiconductor,SS24FL,Schottky diode 40V 2A,SOD-123F,SMD,
+7,D2,1,Lite-On,LTST-C190GKT,LED green,0603,SMD,"Reflow peak 240C max, 10 s max"
+8,D3,1,Lite-On,LTST-C190KRKT,LED red,0603,SMD,
+9,J1,1,JST,B2B-PH-K-S,"Header 2-pin PH, 2 mm, vertical",JST PH 2-pin,thru-hole,
+10,J3,1,GCT,USB4105-GF-A,USB-C receptacle,USB-C 16-pin,SMD,USB-C: solder the 4 through-hole shell legs too
+11,"J4,J5",2,JST,BM04B-SRSS-TB,"Header 4-pin SH, 1 mm",JST SH 4-pin,SMD,
+12,J6,1,JST,BM08B-SRSS-TB(LF)(SN),"Header 8-pin SH, 1 mm",JST SH 8-pin,SMD,
+13,J7,1,Samtec,FTSH-107-01-L-DV-K,Header 14-pos 1.27 mm (STDC14),"SMD 2x7, 1.27 mm",SMD,
+14,LS1,1,Same Sky,CMT-8540S-SMT-TR,Magnetic buzzer 8.5 mm,SMT 8.5 mm,SMD,"Reflow within 48 h of opening the bag, else bake 40C for 24 h"
+15,Q1,1,Diodes Inc,ZXTN25020BFHTA,NPN transistor 20V 4.5A,SOT-23,SMD,
+16,"R1,R16,R17,R18,R21,R22",6,Yageo,RC0402FR-0710KL,Res 10k 1% 1/16W,0402,SMD,
+17,"R8,R9",2,Yageo,RC0603FR-074K7L,Res 4.7k 1% 1/10W,0603,SMD,
+18,"R10,R11",2,Yageo,RC0402FR-075K1L,Res 5.1k 1% 1/16W,0402,SMD,
+19,"R12,R13",2,Yageo,RC0402FR-07120RL,Res 120R 1% 1/16W,0402,SMD,
+20,R14,1,Yageo,RC0402FR-07330RL,Res 330R 1% 1/16W,0402,SMD,
+21,R15,1,Yageo,AC0402FR-072KL,Res 2k 1% 1/16W,0402,SMD,
+22,R19,1,Yageo,RC0402FR-07100RL,Res 100R 1% 1/16W,0402,SMD,
+23,R20,1,Yageo,RC0402FR-071KL,Res 1k 1% 1/16W,0402,SMD,
+24,"SW1,SW2",2,Omron,B3U-1000P,Tactile switch SPST-NO,SMD 3x2.5 mm,SMD,Do not wash
+25,U1,1,Texas Instruments,TLV75533PDRVR,LDO 3.3V 500mA,WSON-6 (DRV0006A),SMD,Two vias in the center pad are open on purpose
+26,U2,1,STMicroelectronics,STM32F415RGT6,MCU Cortex-M4,LQFP-64,SMD,
+27,U3,1,Bosch Sensortec,BMI270,6-axis IMU,LGA-14,SMD,
+28,U4,1,Bosch Sensortec,BMP581,Barometric pressure sensor,LGA-10 (2.0x2.0 mm),SMD,No solder mask under the part on purpose. Do not wash
+29,U5,1,STMicroelectronics,USBLC6-2SC6,USB ESD protection,SOT-23-6,SMD,
+30,U6,1,Winbond,W25Q128JVSIM,16MB SPI NOR flash,SOIC-8 208mil,SMD,
+31,XTAL1,1,ECS International,ECS-80-12-30BQ-JES-TR,"Crystal 8 MHz, 12 pF load, +/-20 ppm tol, +/-50 ppm stab, -40 to 125C",SMD 5.0x3.2 mm 4-pad,SMD,
