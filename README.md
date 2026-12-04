@@ -1,4 +1,4 @@
-# Baseline Drone
+# Drone Project
 
 A (WIP) quadcopter with a self-designed frame, custom flight controller PCB and original flight software.
 
