@@ -1,0 +1,12 @@
+group,part,pick,specs,qty,unit,unit_cost_cad,unit_mass_g,supplier,url,notes
+propulsion,Motor,iFlight XING2 2306 2555KV,4S; 16x16 mm mount; 5 mm shaft,4,pcs,29.99,32.5,Rotor Village,https://rotorvillage.ca/iflight-xing2-2306-1755-2555kv-motor,Mass includes 160 mm wires
+propulsion,Propeller,Gemfan 51433 Hurricane,3-blade; 5 mm hole; 2 CW + 2 CCW per set,3,set,4.69,15.12,Rotor Village,https://rotorvillage.ca/gemfan-51433-hurricane-tri-blade-prop-2cw-2ccw/,Mass of 1 set (4 x 3.78 g)
+propulsion,ESC,Skystars KO60,4-in-1; 60 A; 3-6S; AM32; 30x30,1,pcs,72.99,12,Rotor Village,https://rotorvillage.ca/skystars-ko60-60a-am32-30x30-4in1-esc/,""
+power,Battery,GNB 1500mAh 4S 120C HV,XT60,2,pcs,33.99,146,Rotor Village,https://rotorvillage.ca/gnb-1500mah-4s-120c-hv-lipo-xt60/,"1 flies, 1 spare; mass per pack, +/-1%"
+power,Battery strap,Rotor Village Kevlar Battery Strap w/ Metal Loop,245 x 20 mm; 2 per pack,1,pack,8.99,7.2,Rotor Village,https://rotorvillage.ca/rvs-kevlar-battery-strap-2pk/,""
+power,5 V regulator,Matek Micro BEC 6-30V 5V/9V,6-30 V in; 5 V out; 1.5 A,1,pcs,13.99,1,Rotor Village,https://rotorvillage.ca/Matek-Micro-BEC-6-30V-5V/9V-Adjustable/,""
+radio,Radio receiver,RadioMaster XR2,2.4 GHz ELRS; CRSF; 5 V,1,pcs,15.99,0.8,Rotor Village,https://rotorvillage.ca/radiomaster-xr2-expresslrs-2-4ghz-receiver/,""
+radio,Telemetry radio kit,MicoAir LR900-P,2 modules; 2 antennas; wire set; 5 V; 3.3 V serial; JST-GH 4-pin,1,kit,99.99,8,Rotor Village,https://rotorvillage.ca/micoair-lr900-p-915mhz-telemetry-radio/,Mass of 1 module with no antenna; 1 module flies
+flight control,Flight controller,(custom),STM32F415; 4 layers; 40 x 40 mm,1,pcs,~200,,"",,Custom FC ordered on PCBWay
+radio,Radio transmitter,"RadioMaster Pocket, Transparent Edition",2.4 GHz ELRS,1,pcs,99.99,,Rotor Village,https://rotorvillage.ca/radiomaster-pocket-transmitter-elrs-transparent-edition/,""
+radio,18650 cells for the transmitter,Samsung 30Q 18650,3000 mAh; flat top; 2 cells per pack,1,pack,15.99,,Rotor Village,https://rotorvillage.ca/samsung-30q-18650-3000mah-15a-li-ion-2pc/,""
